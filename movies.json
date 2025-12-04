@@ -1,0 +1,34 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "title": "Dune",
+      "year": 2021,
+      "genre": "Sci-Fi",
+      "id": "3"
+    },
+    {
+      "id": "23ba",
+      "title": "Krish",
+      "year": 2019,
+      "genre": "drama"
+    },
+    {
+      "id": "6d39",
+      "title": "Everything",
+      "year": 2019,
+      "genre": "documentary"
+    }
+  ]
+}
